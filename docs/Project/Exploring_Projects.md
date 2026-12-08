@@ -43,15 +43,11 @@ The **Project Home Page** in Data Catalog is the central place to view and manag
    * Metadata
    * Datasets
    * Permissions
-   * <span style="color:#999999">History (coming soon)</span>
+   * History
    * Data Management Plan (DMP)
    * Seqera (WIP - work in progress)
 
 for a specific project, into one organized interface.
-
-```{note}
-The **History** feature is currently visible but not active. It will be available soon, allowing you to view project activity.
-```
 
 
 ### Inside the Project Home Page
@@ -88,9 +84,9 @@ Just below the description, several key features are displayed:
 
             (see also: {ref}`manage-project-user-permissions`) 
 
-*   <span style="color:#999999">**History**:</span>
-    * <span style="color:#999999">Shows a log of changes made to the project.</span>
-    * <span style="color:#999999">Useful for tracking updates.</span>
+*   **History**:
+    * Shows the changes made to the project's metadata (e.g., name, description, principal investigator), with the newest first.
+    * For each change, you can see who made it, when, and the old and new value.
 
 * **Data Management Plan (DMP)**:
     * Provides an overview of how data will be handled throughout the project lifecycle.
