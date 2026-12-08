@@ -107,7 +107,7 @@ After the command finishes, AzCopy displays a summary. Make sure **Final Job Sta
 ```
 ----------------------------
 
-
+(azure-storage-explorer)=
 ### Azure Storage Explorer
 Azure Storage Explorer is a free desktop application by Microsoft. It is an alternative to AzCopy for users who prefer not to use the command line.
 For more information on how to install see [**here**](https://learn.microsoft.com/en-us/azure/storage/storage-explorer/vs-azure-tools-storage-manage-with-storage-explorer?tabs=windows).
@@ -198,6 +198,64 @@ Currently, deleting a file permanently removes it from Data Catalog. However, fi
 
 
 <br/>
+
+-------------------------------------------------------
+
+## Advanced Download
+
+If you have a lot of large data to download, we recommend using **Azure Storage Explorer**. You can open the dataset there with a read-only URL from Data Catalog. If you don't have Azure Storage Explorer yet, see how to install it [**here**](https://learn.microsoft.com/en-us/azure/storage/storage-explorer/vs-azure-tools-storage-manage-with-storage-explorer?tabs=windows).
+
+```{note}
+You need the **Download Files** permission on the dataset. Without it, the button is greyed out.
+```
+
+1. Open the dataset and click the **Files** tab
+2. Click **`Read-only dataset URL`** and copy the URL
+3. Open Azure Storage Explorer and click the **`plug icon`** on the left side bar to open the Connect dialog
+4. Select **`ADLS Gen2 container or directory`**
+5. Select **`Shared access signature URL (SAS)`** and click **`Next`**
+6. Optionally give the connection a display name and paste the URL from Data Catalog, then click **`Next`**
+7. Click **`Connect`**
+8. Browse the dataset's files, select what you need and click **`Download`**
+
+>The URL is valid for **1 hour**. After that, go back to Data Catalog and create a new one. The link is read-only, so you cannot upload, change or
+delete files with it.
+
+
+```{raw} html
+  <div id="carouselSE" style="text-align:center; max-width:700px; margin:20px auto;">
+  <a id="carouselSE-link" href="../../_static/images/storage_explorer_step1,2.png" target="_blank">
+  <img id="carouselSE-img" src="../../_static/images/storage_explorer_step1,2.png" style="width:100%; border-radius:6px; border:1px solid #ddd;
+  cursor:zoom-in;">
+  </a>
+    <p id="carouselSE-caption" style="color:#555; font-size:0.9em; margin-top:8px;">Steps 1–2: Files tab and Read-only dataset URL</p>
+    <div style="margin-top:10px;">
+      <button onclick="moveSlideSE(-1)" style="margin-right:10px; cursor:pointer;">&lt;</button>
+      <span id="carouselSE-counter" style="font-size:0.9em; color:#555;">1 / 7</span>
+      <button onclick="moveSlideSE(1)" style="margin-left:10px; cursor:pointer;">&gt;</button>
+    </div>
+  </div>
+
+  <script>
+    const slidesSE = [
+      { src: "../../_static/images/storage_explorer_step1,2.png", caption: "Steps 1–2: Files tab and Read-only dataset URL" },
+      { src: "../../_static/images/storage_explorer_copy_url.png", caption: "Step 2: Copy the URL" },
+      { src: "../../_static/images/storage_explorer_step3,4.png", caption: "Steps 3–4: Connect dialog and ADLS Gen2 container or directory" },
+      { src: "../../_static/images/storage_explorer_step5.png", caption: "Step 5: Shared access signature URL (SAS)" },
+      { src: "../../_static/images/storage_explorer_step6.png", caption: "Step 6: Paste the URL" },
+      { src: "../../_static/images/storage_explorer_step7.png", caption: "Step 7: Connect" },
+      { src: "../../_static/images/storage_explorer_step8.png", caption: "Step 8: Download" },
+    ];
+    let currentSE = 0;
+    function moveSlideSE(dir) {
+      currentSE = (currentSE + dir + slidesSE.length) % slidesSE.length;
+      document.getElementById('carouselSE-img').src = slidesSE[currentSE].src;
+      document.getElementById('carouselSE-link').href = slidesSE[currentSE].src;
+      document.getElementById('carouselSE-caption').textContent = slidesSE[currentSE].caption;
+      document.getElementById('carouselSE-counter').textContent = (currentSE + 1) + ' / ' + slidesSE.length;
+    }
+  </script>
+  ```
 
 -------------------------------
 
