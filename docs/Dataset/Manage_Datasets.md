@@ -98,7 +98,9 @@ The tab displays a table view with:
 
 * To **remove a user policy**, click the <img src="../../_static/images/delete.png" alt="open_icon" style="height:1.2em; vertical-align:text-bottom;"> icon in the action column.
 
-
+```{note}
+A user is notified by email when they are added to a dataset.
+```
 
 <br/>
 

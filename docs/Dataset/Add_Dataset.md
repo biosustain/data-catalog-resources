@@ -151,6 +151,7 @@ The **Link To** permission is not needed here. It is only used for {ref}`dataset
 
 After you add a project:
 
+* the project creator is notified by email
 * the project appears under the **Projects** tab on the dataset home page
 * the dataset appears under the **Datasets** tab on the project home page
 
