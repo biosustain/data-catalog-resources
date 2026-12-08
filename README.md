@@ -177,9 +177,7 @@ A workflow is provided for manual cleanup of old PR preview directories that acc
 
 For questions or issues:
 
-1. Check existing [Issues](https://github.com/biosustain/data-catalog-resources/issues)
-2. Create a new issue with detailed description
-3. Contact the [Research Data Management team](mailto:rdm@bright.dtu.dk) or [Ding He](mailto:dinghe@dtu.dk) at BRIGHT
+- Contact [Vasileia Vagena](mailto:vasvag@dtu.dk) at BRIGHT
 
 ## 7. License
 
