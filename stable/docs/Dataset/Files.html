@@ -34,7 +34,7 @@
                         <img src="../../_static/images/DTU_Logo_Corporate_White_RGB.png" width="35" height="25" alt="Wagtail"
                             class="logo-img"
                         />
-                        Data Catalog User Guide (v0.2.2-beta)
+                        Data Catalog User Guide (v0.2.3)
                     </a>
                 
                 
@@ -230,7 +230,7 @@
 </div></section>
 <hr class="docutils" />
 <section id="azure-storage-explorer">
-<h3>Azure Storage Explorer<a class="headerlink" href="#azure-storage-explorer" title="Link to this heading">¶</a></h3>
+<span id="id2"></span><h3>Azure Storage Explorer<a class="headerlink" href="#azure-storage-explorer" title="Link to this heading">¶</a></h3>
 <p>Azure Storage Explorer is a free desktop application by Microsoft. It is an alternative to AzCopy for users who prefer not to use the command line.
 For more information on how to install see <a class="reference external" href="https://learn.microsoft.com/en-us/azure/storage/storage-explorer/vs-azure-tools-storage-manage-with-storage-explorer?tabs=windows" rel="noreferrer" target="_blank"><strong>here</strong></a>.</p>
 <ol class="arabic simple">
@@ -295,11 +295,65 @@ For more information on how to install see <a class="reference external" href="h
 <br/>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>Currently, deleting a file permanently removes it from Data Catalog. However, files can still be <strong>restored within 30 days</strong> of deletion through the storage account. If you need to restore a file, please contact us <a class="reference external" href="mailto:dinghe&#37;&#52;&#48;dtu&#46;dk?cc=pasdom&#37;&#52;&#48;dtu&#46;dk&amp;subject=Data%20Catalog%20-%20File%20Restore%20Request&amp;body=Project%2FDataset%20name%3A%0D%0A%0D%0AFile%20name%3A%0D%0A%0D%0ADate%20deleted%3A%0D" rel="noreferrer" target="_blank">here</a> or email <strong>dinghe&#64;dtu.dk</strong> (CC <strong>pasdom&#64;dtu.dk</strong>).</p>
+<p>Currently, deleting a file permanently removes it from Data Catalog. However, files can still be <strong>restored within 30 days</strong> of deletion through the storage account. If you need to restore a file, please contact us <a class="reference external" href="mailto:vasvag&#37;&#52;&#48;dtu&#46;dk?cc=pasdom&#37;&#52;&#48;dtu&#46;dk&amp;subject=Data%20Catalog%20-%20File%20Restore%20Request&amp;body=Project%2FDataset%20name%3A%0D%0A%0D%0AFile%20name%3A%0D%0A%0D%0ADate%20deleted%3A%0D" rel="noreferrer" target="_blank">here</a> or email <strong>vasvag&#64;dtu.dk</strong> (CC <strong>pasdom&#64;dtu.dk</strong>).</p>
 <p>*<em>Keep in mind that this behavior may change in future releases.</em></p>
 </div>
 <br/>
 </section>
+<hr class="docutils" />
+<section id="advanced-download">
+<h2>Advanced Download<a class="headerlink" href="#advanced-download" title="Link to this heading">¶</a></h2>
+<p>If you have a lot of large data to download, we recommend using <strong>Azure Storage Explorer</strong>. You can open the dataset there with a read-only URL from Data Catalog. If you don’t have Azure Storage Explorer yet, see how to install it <a class="reference external" href="https://learn.microsoft.com/en-us/azure/storage/storage-explorer/vs-azure-tools-storage-manage-with-storage-explorer?tabs=windows" rel="noreferrer" target="_blank"><strong>here</strong></a>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>You need the <strong>Download Files</strong> permission on the dataset. Without it, the button is greyed out.</p>
+</div>
+<ol class="arabic simple">
+<li><p>Open the dataset and click the <strong>Files</strong> tab</p></li>
+<li><p>Click <strong><code class="docutils literal notranslate"><span class="pre">Read-only</span> <span class="pre">dataset</span> <span class="pre">URL</span></code></strong> and copy the URL</p></li>
+<li><p>Open Azure Storage Explorer and click the <strong><code class="docutils literal notranslate"><span class="pre">plug</span> <span class="pre">icon</span></code></strong> on the left side bar to open the Connect dialog</p></li>
+<li><p>Select <strong><code class="docutils literal notranslate"><span class="pre">ADLS</span> <span class="pre">Gen2</span> <span class="pre">container</span> <span class="pre">or</span> <span class="pre">directory</span></code></strong></p></li>
+<li><p>Select <strong><code class="docutils literal notranslate"><span class="pre">Shared</span> <span class="pre">access</span> <span class="pre">signature</span> <span class="pre">URL</span> <span class="pre">(SAS)</span></code></strong> and click <strong><code class="docutils literal notranslate"><span class="pre">Next</span></code></strong></p></li>
+<li><p>Optionally give the connection a display name and paste the URL from Data Catalog, then click <strong><code class="docutils literal notranslate"><span class="pre">Next</span></code></strong></p></li>
+<li><p>Click <strong><code class="docutils literal notranslate"><span class="pre">Connect</span></code></strong></p></li>
+<li><p>Browse the dataset’s files, select what you need and click <strong><code class="docutils literal notranslate"><span class="pre">Download</span></code></strong></p></li>
+</ol>
+<blockquote>
+<div><p>The URL is valid for <strong>1 hour</strong>. After that, go back to Data Catalog and create a new one. The link is read-only, so you cannot upload, change or
+delete files with it.</p>
+</div></blockquote>
+  <div id="carouselSE" style="text-align:center; max-width:700px; margin:20px auto;">
+  <a id="carouselSE-link" href="../../_static/images/storage_explorer_step1,2.png" target="_blank">
+  <img id="carouselSE-img" src="../../_static/images/storage_explorer_step1,2.png" style="width:100%; border-radius:6px; border:1px solid #ddd;
+  cursor:zoom-in;">
+  </a>
+    <p id="carouselSE-caption" style="color:#555; font-size:0.9em; margin-top:8px;">Steps 1–2: Files tab and Read-only dataset URL</p>
+    <div style="margin-top:10px;">
+      <button onclick="moveSlideSE(-1)" style="margin-right:10px; cursor:pointer;">&lt;</button>
+      <span id="carouselSE-counter" style="font-size:0.9em; color:#555;">1 / 7</span>
+      <button onclick="moveSlideSE(1)" style="margin-left:10px; cursor:pointer;">&gt;</button>
+    </div>
+  </div>
+
+  <script>
+    const slidesSE = [
+      { src: "../../_static/images/storage_explorer_step1,2.png", caption: "Steps 1–2: Files tab and Read-only dataset URL" },
+      { src: "../../_static/images/storage_explorer_copy_url.png", caption: "Step 2: Copy the URL" },
+      { src: "../../_static/images/storage_explorer_step3,4.png", caption: "Steps 3–4: Connect dialog and ADLS Gen2 container or directory" },
+      { src: "../../_static/images/storage_explorer_step5.png", caption: "Step 5: Shared access signature URL (SAS)" },
+      { src: "../../_static/images/storage_explorer_step6.png", caption: "Step 6: Paste the URL" },
+      { src: "../../_static/images/storage_explorer_step7.png", caption: "Step 7: Connect" },
+      { src: "../../_static/images/storage_explorer_step8.png", caption: "Step 8: Download" },
+    ];
+    let currentSE = 0;
+    function moveSlideSE(dir) {
+      currentSE = (currentSE + dir + slidesSE.length) % slidesSE.length;
+      document.getElementById('carouselSE-img').src = slidesSE[currentSE].src;
+      document.getElementById('carouselSE-link').href = slidesSE[currentSE].src;
+      document.getElementById('carouselSE-caption').textContent = slidesSE[currentSE].caption;
+      document.getElementById('carouselSE-counter').textContent = (currentSE + 1) + ' / ' + slidesSE.length;
+    }
+  </script></section>
 <hr class="docutils" />
 <section id="api-availability">
 <h2>API Availability<a class="headerlink" href="#api-availability" title="Link to this heading">¶</a></h2>
@@ -333,6 +387,7 @@ For more information on how to install see <a class="reference external" href="h
 </ul>
 </li>
 <li><a class="reference internal" href="#manage-files">Manage Files</a></li>
+<li><a class="reference internal" href="#advanced-download">Advanced Download</a></li>
 <li><a class="reference internal" href="#api-availability">API Availability</a></li>
 </ul>
 </li>
@@ -369,7 +424,7 @@ For more information on how to install see <a class="reference external" href="h
     </div>
         </div>
     </footer>
-        <script src="../../_static/documentation_options.js?v=5130e8b4"></script>
+        <script src="../../_static/documentation_options.js?v=5fc0f989"></script>
         <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
         <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
         <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>

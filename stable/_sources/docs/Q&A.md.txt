@@ -59,7 +59,7 @@ Data Catalog stores your metadata and your files separately and protects them in
 * **Metadata** (the descriptions, permissions and relationships of your projects, datasets and files) is stored in the Data Catalog database, which is backed up daily.
 * **Files** are stored in the Azure Data Lake (Region: West Europe). If a file is deleted, it can be restored within 30 days. Contact us to restore it.
 
-At the moment, the files are stored in one data center only. There is no second copy in another location. Losing data this way is very unlikely, but for important data that cannot be produced again (e.g., raw data), we recommend keeping your own copy as well, for example on the O drive.
+At the moment, the files are stored in two regions, so there is always a second copy in another location. Losing data this way is very unlikely, but for important data that cannot be produced again (e.g., raw data), we recommend keeping your own copy as well, for example on the O drive.
 
 To protect files from being deleted by mistake, you can remove the **Edit Files** permission from users in the dataset's **Permissions** tab (see {ref}`manage-dataset-user-permissions`). Without it, users cannot upload, move or delete files.
 
