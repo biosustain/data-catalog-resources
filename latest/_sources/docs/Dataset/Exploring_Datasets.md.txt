@@ -47,18 +47,12 @@ The **Dataset Home Page** in Data Catalog is the central place to view and manag
    * Files 
    * Projects
    * Permissions
-   * <span style="color:#999999">History (coming soon)</span>
+   * History
    * Lineage
    * Seqera (WIP - work in progress)
 
 
 for a specific dataset, into one organized interface.
-
-```{note}
-The **History** feature is currently visible but not active. It will be available soon, allowing you to view dataset activity.
-
-The **Seqera** section is available in Data Catalog, but the functionality is still under development and may not work as expected.
-```
 
 
 ### Inside the Dataset Home Page
@@ -100,9 +94,9 @@ Just below the description, several key features are displayed:
 
             (see also: {ref}`manage-dataset-user-permissions`)
 
-* <span style="color:#999999">**History**:</span>
-    * <span style="color:#999999">Shows a log of changes made to the dataset.</span>
-    * <span style="color:#999999">Useful for tracking updates.</span>
+* **History**:
+    * Shows the changes made to the dataset's metadata (e.g., name, description, access rights), with the newest first.
+    * For each change, you can see who made it, when, and the old and new value.
 
 
 * **Lineage**
