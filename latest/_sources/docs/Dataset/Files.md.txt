@@ -36,6 +36,16 @@ If you have a lot of large data to upload, we recommend that you use the **advan
 * AzCopy
 * Azure Storage Explorer
 
+```{warning}
+ Click **`Finalize upload`** only after your upload is complete:
+  - **AzCopy:** the summary shows `Final Job Status: Completed`
+  - **Azure Storage Explorer:** the **Activities** panel shows all transfers as complete
+
+ If you click it too early, the files that are still uploading will not be added to the dataset. 
+```
+
+>You can close Data Catalog while your files upload. Come back when the upload is complete to finalize it.
+
 Let's see how to use each tool in more details:
 
 ### AzCopy
@@ -56,7 +66,9 @@ On Windows, the commands below are for Command Prompt. If you use PowerShell, st
 1. Open Command Prompt (Windows) or Terminal (Mac)
 2. Navigate to where AzCopy is saved on your computer, e.g.: 
 
-```cd "C:\Users\YOUR_USERNAME\Downloads\azcopy_windows_amd64_10.32.1" ```
+ ```{code-block}
+  cd "C:\Users\YOUR_USERNAME\Downloads\azcopy_windows_amd64_10.32.1"
+  ```
 
 Keep the quotes if the folder path contains spaces (e.g. OneDrive folders).
 
@@ -83,9 +95,15 @@ azcopy copy "C:\Users\YOUR_USERNAME\Documents" "UPLOAD_URL" --include-pattern "f
 azcopy copy "C:\Users\YOUR_USERNAME\Documents\my-data-folder" "UPLOAD_URL" --recursive
 ```
 
-After the command finishes, AzCopy displays a summary. Make sure **Final Job Status: Completed** and the number of completed transfers matches your files.
+6. **Wait until the upload is finished.** At the end, AzCopy shows a summary. Before you continue, check that it says:
 
-6. Once the upload is complete, go back to Data Catalog and click **`Finalize Upload`**. This will transfer the files back to the dataset and make them visible in the file list.
+  ```
+  Final Job Status: Completed
+  ```
+
+  and that the number of completed transfers matches your files.
+
+7. Go back to Data Catalog and click **`Finalize upload`**. This will transfer the files to the dataset and make them visible in the file list.
 
 
 
@@ -120,7 +138,7 @@ For more information on how to install see [**here**](https://learn.microsoft.co
 6. Select your Azure account and click **`next`**
 7. Optionally give the connection a display name and paste the upload URL provided from the  Data Catalog, then click **`next`**
 8. Click **`Connect`**
-9. Upload your files or folders to the upload location. Check the **Activities** panel at the bottom to make sure all transfers completed successfully.
+9. Upload your files or folders to the upload location. **Wait until the Activities panel at the bottom shows that all transfers are complete.**
 10. Go back to Data Catalog and click **`Finalize Upload`** to move the files into the dataset and make them visible in the files list.
 
 <br/>

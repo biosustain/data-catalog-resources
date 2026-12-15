@@ -102,6 +102,11 @@ The tab displays a table view with:
 A user is notified by email when they are added to a dataset.
 ```
 
+```{tip}
+After the initial save, you can grant or remove additional permissions for a user, by selecting or deselecting the options available. Changes apply immediately.
+
+```
+
 <br/>
 
 -------------------------------
@@ -126,11 +131,64 @@ A user is notified by email when they are added to a dataset.
 
 <br/>
 
+(request-dataset-permissions)=
+### Requesting Permissions
 
-```{tip}
-After the initial save, you can grant or remove additional permissions for a user, by selecting or deselecting the options available. Changes apply immediately.
+Requesting dataset permissions works the same way as requesting project permissions (see {ref}`request-permissions`). If you don't have access to a dataset, or you need
+more permissions on it, you can ask for them in Data Catalog.
 
+> For **restricted** datasets, you can only send a request if you are already on the dataset's permission list. If you are not, you won't see the dataset in Data
+Catalog, so **contact the dataset owner directly**.
+
+1. Open the dataset and click the **Permissions** tab
+2. Click **`Request permissions`**
+3. Select the permissions you need (permissions you already have are greyed out)
+4. Optionally add a note explaining why you need them
+5. Click **`Send request`**
+
+Your request appears under **My requests** on the same tab, where you can follow its status (pending, approved or rejected) and read the reviewer's note.
+
+```{note}
+Users who manage the dataset's permissions are not notified by email yet, so it helps to let them know you have sent a request.
 ```
+
+```{raw} html
+  <div id="carouselDR" style="text-align:center; max-width:700px; margin:20px auto;">
+    <a id="carouselDR-link" href="../../_static/images/request-permission-dataset-1.png" target="_blank">
+      <img id="carouselDR-img" src="../../_static/images/request-permission-dataset-1.png" style="width:100%; border-radius:6px; border:1px solid #ddd; cursor:zoom-in;">
+    </a>
+    <p id="carouselDR-caption" style="color:#555; font-size:0.9em; margin-top:8px;">Steps 1–2: Permissions tab and Request permissions</p>
+    <div style="margin-top:10px;">
+      <button onclick="moveSlideDR(-1)" style="margin-right:10px; cursor:pointer;">&lt;</button>
+      <span id="carouselDR-counter" style="font-size:0.9em; color:#555;">1 / 3</span>
+      <button onclick="moveSlideDR(1)" style="margin-left:10px; cursor:pointer;">&gt;</button>
+    </div>
+  </div>
+
+  <script>
+    const slidesDR = [
+      { src: "../../_static/images/request-permission-dataset-1.png", caption: "Steps 1–2: Permissions tab and Request permissions" },
+      { src: "../../_static/images/request-permission-dataset-2.png", caption: "Steps 3–5: Choose permissions and Send request" },
+      { src: "../../_static/images/request-permission-dataset-3.png", caption: "Follow your request under My requests" },
+    ];
+    let currentDR = 0;
+    function moveSlideDR(dir) {
+      currentDR = (currentDR + dir + slidesDR.length) % slidesDR.length;
+      document.getElementById('carouselDR-img').src = slidesDR[currentDR].src;
+      document.getElementById('carouselDR-link').href = slidesDR[currentDR].src;
+      document.getElementById('carouselDR-caption').textContent = slidesDR[currentDR].caption;
+      document.getElementById('carouselDR-counter').textContent = (currentDR + 1) + ' / ' + slidesDR.length;
+    }
+  </script>
+  ```
+
+### Reviewing requests
+
+If you have the **Edit Permissions** permission, new requests appear under **Pending requests** on the **Permissions** tab, and a number on the tab shows how many are
+waiting.
+
+* Click **`Approve`** to grant all the requested permissions, or **`Reject`** to decline. You can add an optional note for the requester.
+* A request is approved or rejected as a whole. To grant only some of the permissions, reject it and give them yourself in the permissions table.
 -------------------------------
 
 ## API Availability
