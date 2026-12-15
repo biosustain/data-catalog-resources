@@ -42,16 +42,15 @@ Then, sign in using your ***DTU email and password***.
 
 ## External Collaborators
 
-  At the momemnt Data Catalog is an internal tool and is not available on the public internet. People outside DTU can only get access if a BRIGHT colleague invites them.
+  At the momement, Data Catalog is accessible only from the DTU network (or via the DTU VPN). External collaborators, i.e. people without a dtu.dk email, can also
+  get access, but we need to know their institution's IP range.
 
-  To invite an external collaborator, send an email to **vasvag@dtu.dk** (CC **pasdom@dtu.dk**), or click 
-  [here](mailto:vasvag@dtu.dk?cc=pasdom@dtu.dk&subject=Data%20Catalog%20-%20External%20Collaborator%20Access&body=Collaborator%20email%3A%0D%0A%0D%0AInstitution%20IP%20range%3A%0D%0A) to open a pre-filled email.
+  To invite an external collaborator, send an email to **vasvag@dtu.dk** (CC **pasdom@dtu.dk**), including:
 
-  Include:
   1. Their **email address**
   2. The **IP range** their institution uses
 
-  The external collaborator must also ask their IT department to connect to Data Catalog through their institution's VPN.
+  Or click [here](mailto:vasvag@dtu.dk?cc=pasdom@dtu.dk&subject=Data%20Catalog%20-%20External%20Collaborator%20Access&body=Collaborator%20email%3A%0D%0A%0D%0AInstitution%20IP%20range%3A%0D%0A) to open a pre-filled email.
 
   ------------------------------------------------------------------------
 
