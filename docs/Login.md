@@ -42,7 +42,7 @@ Then, sign in using your ***DTU email and password***.
 
 ## External Collaborators
 
-  At the momement, Data Catalog is accessible only from the DTU network (or via the DTU VPN). External collaborators, i.e. people without a dtu.dk email, can also
+  At the moment, Data Catalog is accessible only from the DTU network (or via the DTU VPN). External collaborators, i.e. people without a dtu.dk email, can also
   get access, but we need to know their institution's IP range.
 
   To invite an external collaborator, send an email to **vasvag@dtu.dk** (CC **pasdom@dtu.dk**), including:
