@@ -3,7 +3,7 @@
 This guide explains how to access the **Data Catalog**.
 
 ➤ All BRIGHT employees have immediate access to Data Catalog. You just need to log in using your DTU credentials.
-If you experience issues accessing the platform, please contact **Pasquale Domenico Colaianni** at [**pasdom@dtu.dk**](mailto:pasdom@dtu.dk) or **Research Data Management** team at [**rdm@bright.dtu.dk**](mailto:rdm@bright.dtu.dk).
+If you experience issues accessing the platform, please [contact us](Contact.md).
 <br/>
 
 
@@ -39,6 +39,20 @@ Then, sign in using your ***DTU email and password***.
 <br/>
 
 -----------------------------------------------------------------------
+
+## External Collaborators
+
+  At the moment, Data Catalog is accessible only from the DTU network (or via the DTU VPN). External collaborators, i.e. people without a dtu.dk email, can also
+  get access, but we need to know their institution's IP range.
+
+  To invite an external collaborator, send an email to **vasvag@dtu.dk** (CC **pasdom@dtu.dk**), including:
+
+  1. Their **email address**
+  2. The **IP range** their institution uses
+
+  Or click [here](mailto:vasvag@dtu.dk?cc=pasdom@dtu.dk&subject=Data%20Catalog%20-%20External%20Collaborator%20Access&body=Collaborator%20email%3A%0D%0A%0D%0AInstitution%20IP%20range%3A%0D%0A) to open a pre-filled email.
+
+  ------------------------------------------------------------------------
 
 ## My Profile
 
