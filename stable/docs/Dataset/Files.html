@@ -34,7 +34,7 @@
                         <img src="../../_static/images/DTU_Logo_Corporate_White_RGB.png" width="35" height="25" alt="Wagtail"
                             class="logo-img"
                         />
-                        Data Catalog User Guide (v0.2.3)
+                        Data Catalog User Guide (v0.2.4)
                     </a>
                 
                 
@@ -167,6 +167,18 @@
 <li><p>AzCopy</p></li>
 <li><p>Azure Storage Explorer</p></li>
 </ul>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Click <strong><code class="docutils literal notranslate"><span class="pre">Finalize</span> <span class="pre">upload</span></code></strong> only after your upload is complete:</p>
+<ul class="simple">
+<li><p><strong>AzCopy:</strong> the summary shows <code class="docutils literal notranslate"><span class="pre">Final</span> <span class="pre">Job</span> <span class="pre">Status:</span> <span class="pre">Completed</span></code></p></li>
+<li><p><strong>Azure Storage Explorer:</strong> the <strong>Activities</strong> panel shows all transfers as complete</p></li>
+</ul>
+<p>If you click it too early, the files that are still uploading will not be added to the dataset.</p>
+</div>
+<blockquote>
+<div><p>You can close Data Catalog while your files upload. Come back when the upload is complete to finalize it.</p>
+</div></blockquote>
 <p>Let’s see how to use each tool in more details:</p>
 <section id="azcopy">
 <h3>AzCopy<a class="headerlink" href="#azcopy" title="Link to this heading">¶</a></h3>
@@ -186,7 +198,9 @@
 <li><p>Open Command Prompt (Windows) or Terminal (Mac)</p></li>
 <li><p>Navigate to where AzCopy is saved on your computer, e.g.:</p></li>
 </ol>
-<p><code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">&quot;C:\Users\YOUR_USERNAME\Downloads\azcopy_windows_amd64_10.32.1&quot;</span> </code></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span> <span class="n">cd</span> <span class="s2">&quot;C:\Users\YOUR_USERNAME\Downloads</span><span class="se">\a</span><span class="s2">zcopy_windows_amd64_10.32.1&quot;</span>
+</pre></div>
+</div>
 <p>Keep the quotes if the folder path contains spaces (e.g. OneDrive folders).</p>
 <ol class="arabic simple" start="3">
 <li><p>Log in to AzCopy:</p></li>
@@ -211,9 +225,15 @@
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">azcopy</span> <span class="n">copy</span> <span class="s2">&quot;C:\Users\YOUR_USERNAME\Documents\my-data-folder&quot;</span> <span class="s2">&quot;UPLOAD_URL&quot;</span> <span class="o">--</span><span class="n">recursive</span>
 </pre></div>
 </div>
-<p>After the command finishes, AzCopy displays a summary. Make sure <strong>Final Job Status: Completed</strong> and the number of completed transfers matches your files.</p>
 <ol class="arabic simple" start="6">
-<li><p>Once the upload is complete, go back to Data Catalog and click <strong><code class="docutils literal notranslate"><span class="pre">Finalize</span> <span class="pre">Upload</span></code></strong>. This will transfer the files back to the dataset and make them visible in the file list.</p></li>
+<li><p><strong>Wait until the upload is finished.</strong> At the end, AzCopy shows a summary. Before you continue, check that it says:</p></li>
+</ol>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Final</span> <span class="n">Job</span> <span class="n">Status</span><span class="p">:</span> <span class="n">Completed</span>
+</pre></div>
+</div>
+<p>and that the number of completed transfers matches your files.</p>
+<ol class="arabic simple" start="7">
+<li><p>Go back to Data Catalog and click <strong><code class="docutils literal notranslate"><span class="pre">Finalize</span> <span class="pre">upload</span></code></strong>. This will transfer the files to the dataset and make them visible in the file list.</p></li>
 </ol>
 <br/>
 <div style="text-align: center;">
@@ -242,7 +262,7 @@ For more information on how to install see <a class="reference external" href="h
 <li><p>Select your Azure account and click <strong><code class="docutils literal notranslate"><span class="pre">next</span></code></strong></p></li>
 <li><p>Optionally give the connection a display name and paste the upload URL provided from the  Data Catalog, then click <strong><code class="docutils literal notranslate"><span class="pre">next</span></code></strong></p></li>
 <li><p>Click <strong><code class="docutils literal notranslate"><span class="pre">Connect</span></code></strong></p></li>
-<li><p>Upload your files or folders to the upload location. Check the <strong>Activities</strong> panel at the bottom to make sure all transfers completed successfully.</p></li>
+<li><p>Upload your files or folders to the upload location. <strong>Wait until the Activities panel at the bottom shows that all transfers are complete.</strong></p></li>
 <li><p>Go back to Data Catalog and click <strong><code class="docutils literal notranslate"><span class="pre">Finalize</span> <span class="pre">Upload</span></code></strong> to move the files into the dataset and make them visible in the files list.</p></li>
 </ol>
 <br/>
@@ -424,7 +444,7 @@ delete files with it.</p>
     </div>
         </div>
     </footer>
-        <script src="../../_static/documentation_options.js?v=5fc0f989"></script>
+        <script src="../../_static/documentation_options.js?v=94496944"></script>
         <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
         <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
         <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>

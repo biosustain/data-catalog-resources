@@ -34,7 +34,7 @@
                         <img src="../../_static/images/DTU_Logo_Corporate_White_RGB.png" width="35" height="25" alt="Wagtail"
                             class="logo-img"
                         />
-                        Data Catalog User Guide (v0.2.3)
+                        Data Catalog User Guide (v0.2.4)
                     </a>
                 
                 
@@ -215,6 +215,10 @@
 <p class="admonition-title">Note</p>
 <p>A user is notified by email when they are added to a project.</p>
 </div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>To grant or remove permissions for a user, simply click or unclick the options available. Changes apply immediately.</p>
+</div>
 <br/>
 <hr class="docutils" />
 <br/>
@@ -231,10 +235,59 @@
   <p><em>Project Permissions</em></p>
 </div><hr class="docutils" />
 <br/>
-<div class="admonition tip">
-<p class="admonition-title">Tip</p>
-<p>To grant or remove permissions for a user, simply click or unclick the options available. Changes apply immediately.</p>
+</section>
+<section id="request-permissions">
+<span id="requesting-permissions"></span><h3>Requesting Permissions<a class="headerlink" href="#request-permissions" title="Link to this heading">¶</a></h3>
+<p>If you don’t have access to a project, or you need more permissions on it, you can ask for them in Data Catalog.</p>
+<ol class="arabic simple">
+<li><p>Open the project and click the <strong>Permissions</strong> tab</p></li>
+<li><p>Click <strong><code class="docutils literal notranslate"><span class="pre">Request</span> <span class="pre">permissions</span></code></strong></p></li>
+<li><p>Select the permissions you need (permissions you already have are greyed out)</p></li>
+<li><p>Optionally add a note explaining why you need them</p></li>
+<li><p>Click <strong><code class="docutils literal notranslate"><span class="pre">Send</span> <span class="pre">request</span></code></strong></p></li>
+</ol>
+<p>Your request appears under <strong>My requests</strong> on the same tab, where you can follow its status (pending, approved or rejected) and read the reviewer’s note.</p>
+<blockquote>
+<div><p>For <strong>restricted</strong> projects, you can only send a request if you are already on the project’s permission list. If you are not, you won’t see the project in Data Catalog, so <strong>contact the project owner directly</strong>.</p>
+</div></blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Users who manage the project’s permissions are not notified by email yet, so it helps to let them know you have sent a request.</p>
 </div>
+<div id="carouselPR" style="text-align:center; max-width:700px; margin:20px auto;">
+  <a id="carouselPR-link" href="../../_static/images/permission-request-1.png" target="_blank">
+    <img id="carouselPR-img" src="../../_static/images/permission-request-1.png" style="width:100%; border-radius:6px; border:1px solid #ddd; cursor:zoom-in;">
+  </a>
+  <p id="carouselPR-caption" style="color:#555; font-size:0.9em; margin-top:8px;">Steps 1–2: Permissions tab and Request permissions</p>
+  <div style="margin-top:10px;">
+    <button onclick="moveSlidePR(-1)" style="margin-right:10px; cursor:pointer;">&lt;</button>
+    <span id="carouselPR-counter" style="font-size:0.9em; color:#555;">1 / 3</span>
+    <button onclick="moveSlidePR(1)" style="margin-left:10px; cursor:pointer;">&gt;</button>
+  </div>
+</div>
+
+<script>
+  const slidesPR = [
+    { src: "../../_static/images/permission-request-1.png", caption: "Steps 1–2: Permissions tab and Request permissions" },
+    { src: "../../_static/images/permission-request-2.png", caption: "Steps 3–5: Choose permissions and Send request" },
+    { src: "../../_static/images/permission-request-3.png", caption: "Follow your request under My requests" },
+  ];
+  let currentPR = 0;
+  function moveSlidePR(dir) {
+    currentPR = (currentPR + dir + slidesPR.length) % slidesPR.length;
+    document.getElementById('carouselPR-img').src = slidesPR[currentPR].src;
+    document.getElementById('carouselPR-link').href = slidesPR[currentPR].src;
+    document.getElementById('carouselPR-caption').textContent = slidesPR[currentPR].caption;
+    document.getElementById('carouselPR-counter').textContent = (currentPR + 1) + ' / ' + slidesPR.length;
+  }
+</script></section>
+<section id="reviewing-requests">
+<h3>Reviewing requests<a class="headerlink" href="#reviewing-requests" title="Link to this heading">¶</a></h3>
+<p>If you have the <strong>Edit Permissions</strong> permission, new requests appear under <strong>Pending requests</strong> on the <strong>Permissions</strong> tab, and a number on the tab shows how many are waiting.</p>
+<ul class="simple">
+<li><p>Click <strong><code class="docutils literal notranslate"><span class="pre">Approve</span></code></strong> to grant all the requested permissions, or <strong><code class="docutils literal notranslate"><span class="pre">Reject</span></code></strong> to decline. You can add an optional note for the requester.</p></li>
+<li><p>A request is approved or rejected as a whole. To grant only some of the permissions, reject it and give them yourself in the permissions table.</p></li>
+</ul>
 </section>
 </section>
 <hr class="docutils" />
@@ -270,6 +323,8 @@
 <li><a class="reference internal" href="#manage-project-user-permissions">Manage Projects User Permissions</a><ul>
 <li><a class="reference internal" href="#how-the-permissions-tab-works">How the permissions Tab Works</a></li>
 <li><a class="reference internal" href="#adding-or-removing-users">Adding or Removing Users</a></li>
+<li><a class="reference internal" href="#request-permissions">Requesting Permissions</a></li>
+<li><a class="reference internal" href="#reviewing-requests">Reviewing requests</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#api-availability">API Availability</a></li>
@@ -308,7 +363,7 @@
     </div>
         </div>
     </footer>
-        <script src="../../_static/documentation_options.js?v=5fc0f989"></script>
+        <script src="../../_static/documentation_options.js?v=94496944"></script>
         <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
         <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
         <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
