@@ -26,7 +26,7 @@ If a file with the same name already exists, a **`File conflict`** dialog appear
 
 
 ```{tip}
-Total upload time depends entirely on your network's upload speed. For large transfers (5+ GB), use a **wired connection** instead of Wi-Fi to achieve faster and more stable uploads.
+Total upload time depends entirely on your network's upload speed. For large transfers (5+ GB), use a **wired connection** instead of Wi-Fi to achieve faster and more stable uploads. There is no size limit for files.
 ```
 
 (advanced-upload)=

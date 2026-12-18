@@ -33,7 +33,7 @@
                         <img src="../_static/images/DTU_Logo_Corporate_White_RGB.png" width="35" height="25" alt="Wagtail"
                             class="logo-img"
                         />
-                        Data Catalog User Guide (v0.2.4)
+                        Data Catalog User Guide (v0.2.5)
                     </a>
                 
                 
@@ -179,9 +179,36 @@ Copying them back to Data Catalog does not remove them from the data registry.</
 <p class="admonition-title">Note</p>
 <p>You must have the <strong>Setup Workspaces</strong> permission on the project to set up a workspace.</p>
 </div>
-</section>
-<section id="part-2-create-a-data-registry-for-a-dataset">
-<h2>Part 2: Create a Data Registry for a Dataset<a class="headerlink" href="#part-2-create-a-data-registry-for-a-dataset" title="Link to this heading">¶</a></h2>
+ <br/>
+<div id="carousel3" style="text-align:center; max-width:700px; margin:20px auto;">
+<a id="carousel3-link" href="../_static/images/workspace2,3.png" target="_blank">
+<img id="carousel3-img" src="../_static/images/workspace2,3.png" style="width:100%; border-radius:6px; border:1px solid #ddd; cursor:zoom-in;">
+</a>
+  <p id="carousel3-caption" style="color:#555; font-size:0.9em; margin-top:8px;">Steps: 2-3</p>
+  <div style="margin-top:10px;">
+    <button onclick="moveSlide3(-1)" style="margin-right:10px; cursor:pointer;"><</button>
+    <span id="carousel3-counter" style="font-size:0.9em; color:#555;">1 / 3</span>
+    <button onclick="moveSlide3(1)" style="margin-left:10px; cursor:pointer;">></button>
+  </div>
+</div>
+
+<script>
+  const slides3 = [
+    { src: "../_static/images/workspace2,3.png", caption: "Steps: 2-3" },
+    { src: "../_static/images/seqera_workspace_open.png", caption: "Seqera workspace in Data Catalog"},
+    { src: "../_static/images/workspace_seqera.png", caption: "Seqera workspace in Seqera"},
+  ];
+    let current3 = 0;
+ function moveSlide3(dir) {
+    current3 = (current3 + dir + slides3.length) % slides3.length;
+    document.getElementById('carousel3-img').src = slides3[current3].src;
+    document.getElementById('carousel3-link').href = slides3[current3].src;
+    document.getElementById('carousel3-caption').textContent = slides3[current3].caption;
+    document.getElementById('carousel3-counter').textContent = (current3 + 1) + ' / ' + slides3.length;
+  }
+</script></section>
+<section id="seqera-workspace-part2">
+<span id="part-2-create-a-data-registry-for-a-dataset"></span><h2>Part 2: Create a Data Registry for a Dataset<a class="headerlink" href="#seqera-workspace-part2" title="Link to this heading">¶</a></h2>
 <ol class="arabic">
 <li><p>Open the dataset with the files you want to use as input for running Nextflow pipelines</p></li>
 <li><p>Click the <strong><code class="docutils literal notranslate"><span class="pre">Seqera</span></code></strong> tab on the dataset home page</p></li>
@@ -205,6 +232,19 @@ its name to see its details, and then click the <strong><code class="docutils li
 </div></blockquote>
 </li>
 <li><p>In Seqera, select the pipeline you want to run and start your analysis. You can use the pipelines already in your workspace, pipelines built by the Informatics Platform, or add your own Nextflow pipeline.</p></li>
+</ol>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Before you launch a pipeline, change the work directory to a folder in your data registry, for example <code class="docutils literal notranslate"><span class="pre">&lt;data</span> <span class="pre">registry</span> <span class="pre">name&gt;/work</span></code>. Seqera fills in <code class="docutils literal notranslate"><span class="pre">az://workdirectory</span></code> by default, and the pipeline will fail if you keep it.</p>
+<p>Your input, work directory and output must all be in the same data registry:</p>
+<ul class="simple">
+<li><p>Work directory: <code class="docutils literal notranslate"><span class="pre">&lt;data</span> <span class="pre">registry</span> <span class="pre">name&gt;/work</span></code> (temporary files, you can ignore them afterwards)</p></li>
+<li><p>Input: click Browse and select the files in your data registry</p></li>
+<li><p>Output: <code class="docutils literal notranslate"><span class="pre">&lt;data</span> <span class="pre">registry</span> <span class="pre">name&gt;/results</span></code></p></li>
+</ul>
+<p>If you add your own pipeline, you can set the work directory when you add it. If you use a pipeline that is already in the Launchpad, change it on the launch page before you click Launch.</p>
+</div>
+<ol class="arabic simple" start="7">
 <li><p>Once the analysis is complete, return to Data Catalog and click the <strong><code class="docutils literal notranslate"><span class="pre">Copy</span> <span class="pre">into</span> <span class="pre">new</span> <span class="pre">dataset</span></code></strong> button. A dialog window will appear where you can:</p>
 <ul class="simple">
 <li><p>Select the <strong>folder</strong> you want to copy into the new dataset, or enter its path manually</p></li>
@@ -221,27 +261,31 @@ its name to see its details, and then click the <strong><code class="docutils li
 </div>
 <br/>
 <div id="carousel" style="text-align:center; max-width:700px; margin:20px auto;">
-<a id="carousel-link" href="../_static/images/seqera-steps-2-3-4.png" target="_blank">
-<img id="carousel-img" src="../_static/images/seqera-steps-2-3-4.png" style="width:100%; border-radius:6px; border:1px solid #ddd; cursor:zoom-in;">
+<a id="carousel-link" href="../_static/images/data-registry2,3,4.png" target="_blank">
+<img id="carousel-img" src="../_static/images/data-registry2,3,4.png" style="width:100%; border-radius:6px; border:1px solid #ddd; cursor:zoom-in;">
 </a>
-  <p id="carousel-caption" style="color:#555; font-size:0.9em; margin-top:8px;">Steps: 1-4</p>
+  <p id="carousel-caption" style="color:#555; font-size:0.9em; margin-top:8px;">Steps 1-4: Create a new data registry</p>
   <div style="margin-top:10px;">
     <button onclick="moveSlide(-1)" style="margin-right:10px; cursor:pointer;"><</button>
-    <span id="carousel-counter" style="font-size:0.9em; color:#555;">1 / 5</span>
+    <span id="carousel-counter" style="font-size:0.9em; color:#555;">1 / 9</span>
     <button onclick="moveSlide(1)" style="margin-left:10px; cursor:pointer;">></button>
   </div>
 </div>
 
 <script>
   const slides = [
-    { src: "../_static/images/seqera-steps-2-3-4.png", caption: "Steps: 1-4" },
-    { src: "../_static/images/seqera-step-5.png", caption: "Step 5"},
-    { src: "../_static/images/seqera-step-5a.png", caption: "Step 5"},
-    { src: "../_static/images/seqera-step-7.png", caption: "Step 7"},
-    { src: "../_static/images/seqera-new-dataset.png", caption: "Step 7"},
+    { src: "../_static/images/data-registry2,3,4.png", caption: "Steps 1-4: Create a new data registry" },
+    { src: "../_static/images/step5.png", caption: "Open data registry in Seqera" },
+    { src: "../_static/images/seqera-data-registry.png", caption: "Data registry in Seqera" },
+    { src: "../_static/images/data-registry6.png", caption: "Select the pipeline" },
+    { src: "../_static/images/change_work_directory.png", caption: "Change work directory" },
+    { src: "../_static/images/seqera-inputs,outputs.png", caption: "Input/Output options and launch" },
+    { src: "../_static/images/seqera-data-registry-after-run.png", caption: "Data registry after the run" },
+    { src: "../_static/images/data-registry7.png", caption: "Copy results back to Data Catalog" },
+    { src: "../_static/images/data-registry_copyback.png", caption: "Copy results back as a new dataset" },
   ];
-    let current = 0;
- function moveSlide(dir) {
+  let current = 0;
+  function moveSlide(dir) {
     current = (current + dir + slides.length) % slides.length;
     document.getElementById('carousel-img').src = slides[current].src;
     document.getElementById('carousel-link').href = slides[current].src;
@@ -309,8 +353,8 @@ its name to see its details, and then click the <strong><code class="docutils li
 <p>From each <strong>data registry</strong> you can:</p>
 <ul class="simple">
 <li><p><strong><code class="docutils literal notranslate"><span class="pre">Open</span></code></strong> it directly in Seqera, using the <strong><img src="../_static/images/open-seqera.png" alt="open_icon" style="height:1.2em; vertical-align:text-bottom;"></strong> icon.</p></li>
-<li><p><strong><code class="docutils literal notranslate"><span class="pre">Overwrite</span></code>:</strong> updates the data registry in Seqera with the latest files from the dataset. Use this if you have added or changed files in the dataset after creating the
-data registry. Pipeline results already in the data registry are kept. You must have the <strong>Download Files</strong> permission on the dataset to use it.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">Overwrite</span></code>:</strong> updates the data registry in Seqera with the latest files from the dataset. Use this if you have added or changed files in the dataset after creating the data registry. Pipeline results already in the data registry are kept. Files you deleted from the dataset are not removed from the data registry.
+You must have the <strong>Download Files</strong> permission on the dataset to use it.</p></li>
 <li><p><strong><code class="docutils literal notranslate"><span class="pre">Copy</span> <span class="pre">into</span> <span class="pre">new</span> <span class="pre">dataset</span></code>:</strong> creates a new dataset from the Seqera data registry.</p></li>
 <li><p><strong><code class="docutils literal notranslate"><span class="pre">Delete</span></code>:</strong> removes the data registry and all its files in Seqera, including your pipeline results. Use <strong><code class="docutils literal notranslate"><span class="pre">Copy</span> <span class="pre">into</span> <span class="pre">new</span> <span class="pre">dataset</span></code></strong> first if you want to keep them.</p></li>
 </ul>
@@ -348,7 +392,7 @@ data registry. Pipeline results already in the data registry are kept. You must 
 <li><a class="reference internal" href="#">Seqera (WIP)</a><ul>
 <li><a class="reference internal" href="#quick-overview-data-catalog-to-seqera-and-back">Quick Overview: Data Catalog to Seqera and Back</a></li>
 <li><a class="reference internal" href="#part-1-set-up-the-project-s-seqera-workspace">Part 1: Set Up the Project’s Seqera Workspace</a></li>
-<li><a class="reference internal" href="#part-2-create-a-data-registry-for-a-dataset">Part 2: Create a Data Registry for a Dataset</a></li>
+<li><a class="reference internal" href="#seqera-workspace-part2">Part 2: Create a Data Registry for a Dataset</a></li>
 <li><a class="reference internal" href="#manage-seqera-workspace">Viewing and Managing Seqera Workspaces and Data Registries</a></li>
 <li><a class="reference internal" href="#api-availability">API Availability</a></li>
 </ul>
@@ -386,7 +430,7 @@ data registry. Pipeline results already in the data registry are kept. You must 
     </div>
         </div>
     </footer>
-        <script src="../_static/documentation_options.js?v=94496944"></script>
+        <script src="../_static/documentation_options.js?v=3031ed5d"></script>
         <script src="../_static/doctools.js?v=fd6eb6e6"></script>
         <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
         <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
