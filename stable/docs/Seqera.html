@@ -13,7 +13,7 @@
       <link rel="stylesheet" type="text/css" href="../_static/sphinx-new-tab-link.css?v=d87cb1ac" />
       <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
       <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
-      <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=a5c75b7f" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=d7bb73d0" />
             <link rel="index" title="Index" href="../genindex.html" />
             <link rel="search" title="Search" href="../search.html" />
             <link rel="top" title="Data Catalog User Guide" href="#" />
@@ -33,7 +33,7 @@
                         <img src="../_static/images/DTU_Logo_Corporate_White_RGB.png" width="35" height="25" alt="Wagtail"
                             class="logo-img"
                         />
-                        Data Catalog User Guide (v0.2.5)
+                        Data Catalog User Guide (v0.2.6)
                     </a>
                 
                 
@@ -148,7 +148,8 @@ in two parts:</p>
 <p class="admonition-title">Tip</p>
 <p>→ <strong>Seqera workspace</strong>: your project’s space in Seqera, where you choose and run pipelines. The pipelines run on Azure (Microsoft’s cloud). <a class="reference external" href="https://docs.seqera.io/platform-cloud/orgs-and-teams/workspace-management" rel="noreferrer" target="_blank">Learn more</a></p>
 <p>→ <strong>Data registry</strong>: a copy of a dataset’s files inside the workspace, so your pipeline can read them. When your pipeline finishes, you’ll find the results here too.
-Copying them back to Data Catalog does not remove them from the data registry.</p>
+Copying them back to Data Catalog does not remove them from the data registry.
+In Seqera, a data registry is called a <strong>data repository</strong>.</p>
 <p>→ <strong>Nextflow</strong>: a computational workflow orchestrator and a language to build the workflows (pipelines). It makes sure an analysis runs the same way every time. <a class="reference external" href="https://docs.seqera.io/nextflow/" rel="noreferrer" target="_blank">Learn more</a>.</p>
 </div>
 <section id="quick-overview-data-catalog-to-seqera-and-back">
@@ -235,12 +236,12 @@ its name to see its details, and then click the <strong><code class="docutils li
 </ol>
 <div class="admonition important">
 <p class="admonition-title">Important</p>
-<p>Before you launch a pipeline, change the work directory to a folder in your data registry, for example <code class="docutils literal notranslate"><span class="pre">&lt;data</span> <span class="pre">registry</span> <span class="pre">name&gt;/work</span></code>. Seqera fills in <code class="docutils literal notranslate"><span class="pre">az://workdirectory</span></code> by default, and the pipeline will fail if you keep it.</p>
+<p>Before you launch a pipeline, change the work directory to a folder in your data registry (in Seqera it is called a <strong>data repository</strong>). Data Catalog sets the work directory to <code class="docutils literal notranslate"><span class="pre">az://workdirectory</span></code> by default. Changing it keeps everything for your run in one place, so the pipeline can read your input files.</p>
 <p>Your input, work directory and output must all be in the same data registry:</p>
 <ul class="simple">
-<li><p>Work directory: <code class="docutils literal notranslate"><span class="pre">&lt;data</span> <span class="pre">registry</span> <span class="pre">name&gt;/work</span></code> (temporary files, you can ignore them afterwards)</p></li>
-<li><p>Input: click Browse and select the files in your data registry</p></li>
-<li><p>Output: <code class="docutils literal notranslate"><span class="pre">&lt;data</span> <span class="pre">registry</span> <span class="pre">name&gt;/results</span></code></p></li>
+<li><p>Work directory: <code class="docutils literal notranslate"><span class="pre">az://&lt;data</span> <span class="pre">registry</span> <span class="pre">name&gt;/work</span></code>, for example <code class="docutils literal notranslate"><span class="pre">az://65-vasvag-85cb69/work</span></code> (temporary files, you can ignore them afterwards)</p></li>
+<li><p>Input: click Browse and select the files in your data registry, for example <code class="docutils literal notranslate"><span class="pre">az://65-vasvag-85cb69/test_data.txt</span></code></p></li>
+<li><p>Output: <code class="docutils literal notranslate"><span class="pre">az://&lt;data</span> <span class="pre">registry</span> <span class="pre">name&gt;/results</span></code>, for example <code class="docutils literal notranslate"><span class="pre">az://65-vasvag-85cb69/results</span></code></p></li>
 </ul>
 <p>If you add your own pipeline, you can set the work directory when you add it. If you use a pipeline that is already in the Launchpad, change it on the launch page before you click Launch.</p>
 </div>
@@ -430,7 +431,7 @@ You must have the <strong>Download Files</strong> permission on the dataset to u
     </div>
         </div>
     </footer>
-        <script src="../_static/documentation_options.js?v=3031ed5d"></script>
+        <script src="../_static/documentation_options.js?v=07c96737"></script>
         <script src="../_static/doctools.js?v=fd6eb6e6"></script>
         <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
         <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
