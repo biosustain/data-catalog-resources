@@ -115,9 +115,9 @@ You must have the **Setup Workspaces** permission on the project to set up a wor
 Before you launch a pipeline, change the work directory to a folder in your data registry (in Seqera it is called a **data repository**). Data Catalog sets the work directory to `az://workdirectory` by default. Changing it keeps everything for your run in one place, so the pipeline can read your input files.
 
 Your input, work directory and output must all be in the same data registry:
-   - Work directory: `az://65-vasvag-85cb69/work` (temporary files, you can ignore them afterwards)
-   - Input: `az://65-vasvag-85cb69/test_data.txt` (click Browse and select the files in your data registry) 
-   - Output: `az://65-vasvag-85cb69/results`
+   - Work directory: `az://<data registry name>/work`, for example `az://65-vasvag-85cb69/work` (temporary files, you can ignore them afterwards)
+   - Input: click Browse and select the files in your data registry, for example `az://65-vasvag-85cb69/test_data.txt`
+   - Output: `az://<data registry name>/results`, for example `az://65-vasvag-85cb69/results`
 
 If you add your own pipeline, you can set the work directory when you add it. If you use a pipeline that is already in the Launchpad, change it on the launch page before you click Launch.
 ```
