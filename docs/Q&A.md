@@ -99,6 +99,15 @@ When you create a project in Data Catalog, you can link it to the matching Bench
 <br/>
 
 <details>
+<summary><strong>Is there a size limit for uploading files?</strong></summary>
+
+No, there is no size limit. If you need to upload more than 5GB, we recommend using the advanced upload {ref}`advanced-upload` option instead of drag and drop. It lets you upload files with AzCopy or Azure Storage Explorer.
+
+</details>
+
+<br/>
+
+<details>
 <summary><strong>What pipelines can I run?</strong></summary>
 
 Pipelines run through Seqera and must be written in **Nextflow**.
