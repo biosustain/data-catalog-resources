@@ -19,6 +19,7 @@ Seqera ([Seqera Platform Cloud](https://docs.seqera.io/platform-cloud/)) is a we
 
   → **Data registry**: a copy of a dataset's files inside the workspace, so your pipeline can read them. When your pipeline finishes, you'll find the results here too.
   Copying them back to Data Catalog does not remove them from the data registry.
+  In Seqera, a data registry is called a **data repository**.
 
   → **Nextflow**: a computational workflow orchestrator and a language to build the workflows (pipelines). It makes sure an analysis runs the same way every time. [Learn more](https://docs.seqera.io/nextflow/).
 ```
@@ -111,12 +112,12 @@ You must have the **Setup Workspaces** permission on the project to set up a wor
 6. In Seqera, select the pipeline you want to run and start your analysis. You can use the pipelines already in your workspace, pipelines built by the Informatics Platform, or add your own Nextflow pipeline.
 
 ```{important}
-Before you launch a pipeline, change the work directory to a folder in your data registry, for example `<data registry name>/work`. Seqera fills in `az://workdirectory` by default, and the pipeline will fail if you keep it.
+Before you launch a pipeline, change the work directory to a folder in your data registry (in Seqera it is called a **data repository**). Data Catalog sets the work directory to `az://workdirectory` by default. Changing it keeps everything for your run in one place, so the pipeline can read your input files.
 
 Your input, work directory and output must all be in the same data registry:
-   - Work directory: `<data registry name>/work` (temporary files, you can ignore them afterwards)
-   - Input: click Browse and select the files in your data registry
-   - Output: `<data registry name>/results`
+   - Work directory: `az://65-vasvag-85cb69/work` (temporary files, you can ignore them afterwards)
+   - Input: click Browse and select the files in your data registry (e.g., `az://65-vasvag-85cb69/test_data.txt`)
+   - Output: `az://65-vasvag-85cb69/results`
 
 If you add your own pipeline, you can set the work directory when you add it. If you use a pipeline that is already in the Launchpad, change it on the launch page before you click Launch.
 ```
