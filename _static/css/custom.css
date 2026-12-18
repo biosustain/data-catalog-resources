@@ -760,3 +760,9 @@ body.dark-mode .admonition,
     padding: 0 16px !important;
     opacity: 0 !important;
 }
+
+/* Lists inside admonitions: keep room on the left for the bullets */
+.admonition > ul:not(.admonition-title),
+.admonition > ol:not(.admonition-title) {
+    padding-left: 2.5rem !important;
+}
