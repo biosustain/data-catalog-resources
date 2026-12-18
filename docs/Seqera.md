@@ -116,7 +116,7 @@ Before you launch a pipeline, change the work directory to a folder in your data
 
 Your input, work directory and output must all be in the same data registry:
    - Work directory: `az://65-vasvag-85cb69/work` (temporary files, you can ignore them afterwards)
-   - Input: click Browse and select the files in your data registry (e.g., `az://65-vasvag-85cb69/test_data.txt`)
+   - Input: `az://65-vasvag-85cb69/test_data.txt` (click Browse and select the files in your data registry) 
    - Output: `az://65-vasvag-85cb69/results`
 
 If you add your own pipeline, you can set the work directory when you add it. If you use a pipeline that is already in the Launchpad, change it on the launch page before you click Launch.
